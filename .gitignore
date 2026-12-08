@@ -1,0 +1,19 @@
+# Assignment-generated personal data
+data/handbook.md
+data/sample_qa.json
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Editor / operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
